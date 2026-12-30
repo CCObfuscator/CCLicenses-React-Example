@@ -1,0 +1,43 @@
+:root {
+  color-scheme: dark;
+  --back: #0f1115;
+  --panel: #1a1d24;
+  --line: #3a404c;
+  --text: #f2f4f8;
+  --muted: #a3abba;
+  --accent: #3d68e8;
+  --problem: #ff8a8a;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--back);
+  color: var(--text);
+  font: 15px/1.5 system-ui, sans-serif;
+}
+
+h1 { margin: 0; font-size: 24px; line-height: 1.25; }
+p { margin: 6px 0 0; }
+
+.page { padding: 32px; }
+.sign-in { display: grid; min-height: 100vh; padding: 24px; place-items: center; }
+.sign-in form { width: min(100%, 380px); }
+.muted { color: var(--muted); }
+.problem { margin-top: 12px; color: var(--problem); overflow-wrap: anywhere; }
+
+label { display: block; margin: 24px 0 6px; }
+
+input, button {
+  width: 100%;
+  min-height: 44px;
+  border-radius: 8px;
+  font: inherit;
+}
+
+input { padding: 0 12px; border: 1px solid var(--line); background: var(--panel); color: inherit; }
+button { margin-top: 20px; border: 0; background: var(--accent); color: #fff; font-weight: 600; cursor: pointer; }
+button:hover { filter: brightness(1.1); }
+button:disabled { opacity: 0.6; cursor: default; }
+:focus-visible { outline: 2px solid #9db6ff; outline-offset: 2px; }

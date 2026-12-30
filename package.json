@@ -1,0 +1,21 @@
+{
+  "name": "licensed-app-react",
+  "productName": "Licensed app (React)",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Desktop program made with React and Electron that only works with a valid CCLicenses license",
+  "main": "electron/main.js",
+  "engines": { "node": ">=22.12" },
+  "scripts": {
+    "dev": "node dev.mjs",
+    "build": "vite build",
+    "start": "vite build && electron ."
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "electron": "^45.8.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^8.4.6"
+  }
+}
